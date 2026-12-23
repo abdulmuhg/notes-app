@@ -7,7 +7,7 @@ A small Android app for notes and task lists, written to practise RecyclerView, 
 
 ## Features
 
-- Two tabs: **Notes** and **Tasks**
+- Bottom navigation between **Tasks** and **Notes**
 - Tasks hold a checklist of to-dos
 - A create screen for new notes and tasks
 - Custom `NoteView`, `TaskView` and `TodoView` components on a shared `BaseRecyclerAdapter`
